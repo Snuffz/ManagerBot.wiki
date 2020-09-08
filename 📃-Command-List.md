@@ -53,7 +53,7 @@ Defines the maximum number of mentions that a message can have. Any message that
 
 ### **`..raidmode <ON | OFF>`**
 
-Enable/Disable anti-bad words filter.
+Enable/Disable anti-raid mode.
 
 * ## 🗺 General
 ### **`..info`**
