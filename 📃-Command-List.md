@@ -50,3 +50,26 @@ Defines the maximum number of lines that a message can have. Any message that co
 ### **`maxmentions <number | OFF>`**
 
 Defines the maximum number of mentions that a message can have. Any message that contains more than the maximum will be deleted and users will receive a strike for each additional line.
+
+### **`raidmode <ON | OFF>`**
+
+Enable/Disable anti-bad words filter.
+
+* ## 🗺 General
+### **`info`**
+See informations regarding bot itself.
+
+### **`invite`**
+Sends the Manager's invite.
+
+### **`ping`**
+Shows the ping.
+
+### **`roleinfo <role>`**
+See informations regarding bot itself.
+
+### **`info`**
+See informations regarding bot itself.
+
+### **`info`**
+See informations regarding bot itself.
