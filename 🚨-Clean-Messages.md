@@ -20,4 +20,4 @@ Note: Pinned messages will be ignored, obviously removing the pinned filter.
 - Messages older than 2 weeks cannot be deleted.
 - Shouldn't have started this as a list hahaha.
 
-# It is currently possible to delete more than 100 messages, but maybe I will change that because of the rate limit.
+ It is currently possible to delete more than 100 messages, but maybe I will change that because of the rate limit.
