@@ -16,4 +16,14 @@ The durations must be informed after a number or next to it. Follow the example 
 ..command @user 1d optional reason
 ```
 
+## ℹ Multiple Users
+
+The Manager can catch all users of the message, reducing the number of arguments you have to use. Follow the example below:
+
+```
+..command @Snuff @Drethen @Eleven reason 
+..command 602140733985652759 109343000785670144 337410863545843714 reason
+```
+
+
 
