@@ -128,3 +128,75 @@ Kicks all users provided by the voice channel
 ### **`..voicemove [channel]`**
 
 Move all members from one channel to another.
+
+* ## ⚙ Settings
+
+### **`..avatarlog <#channel or OFF>`**
+
+Defines the channel on which the avatar changes of the server members will be sent.
+
+### **`..messagelog <#channel or OFF>`**
+
+Defines the channel on which deleted and edited messages will be sent.
+
+### **`..modlog <#channel or OFF>`**
+
+Define the channel in which the Moderation logs will appearo.
+
+### **`..modrole <role>`**
+
+Set the moderation role on the server. Members with this role can use all Moderation Commands, even without the original permissions.
+
+### **`..prefix <prefix>`**
+
+Change the prefix and change all commands that had the old prefix.
+
+### **`..punishments <add | remove> <number> <action> [duration]`**
+
+Defines the punishment to be applied when a certain number of strikes is reached.
+
+### **`..serverlog <#channel or OFF>`**
+
+Defines the punishment to be applied when a certain number of strikes is reached.
+
+### **`..settings`**
+
+View your guild's settings, like a boss!
+
+### **`..setup`**
+
+Makes the bot completely configure something on the server.
+
+### **`..timezone <zone>`**
+
+Sets the time stamp for server-log, mod-log and member-log records.
+
+### **`..voicelog <#channel or OFF>`**
+
+Defines the channel on which the voice channel inputs and outputs of the server will be sent, etc.
+
+* ## 🛠 Tools
+
+### **`announce <channel> <role> <message>`**
+
+Announce something on some channel.
+
+### **`announce <channel> <role> <message>`**
+
+Announce something on some channel.
+
+### **`audit [number]`**
+
+Shows the latest audit logs.
+
+### **`dehoist [symbol]`**
+
+Changes the nickname of all users who have such a symbol provided.
+
+### **`lookup <userID | guildID or guild Invite>`**
+
+Search for a user or guild using the ID or invite.
+
+### **`track <invite-code>`**
+
+See information about an invite code.
