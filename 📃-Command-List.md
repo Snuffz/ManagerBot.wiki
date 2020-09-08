@@ -1,75 +1,130 @@
 * ## 🛡 Automod
-### **`antibad <strikes>`**
+### **`..antibad <strikes>`**
 
 Configures how many strikes a user acquired when sending a dirty word.
 
-### **`anticopypasta <strikes>`**
+### **`..anticopypasta <strikes>`**
 
 Configures how many strikes a user acquired when sending a copy pasta.
 
-### **`antieveryone <strikes>`**
+### **`..antieveryone <strikes>`**
 
 Configures how many strikes a user acquired when sending a @everyone/@here.
 
-### **`antiinvite <strikes>`**
+### **`..antiinvite <strikes>`**
 
 Configures how many strikes a user acquired when sending an invitation from another server.
 
-### **`antinsfw <strikes>`**
+### **`..antinsfw <strikes>`**
 
 Configures how many strikes a user acquired when sending an NSFW image.
 
-### **`antireferral <strikes>`**
+### **`..antireferral <strikes>`**
 
 Configures how many strikes a user acquired when sending referral links.
 
-### **`antispam <strikes>`**
+### **`..antispam <strikes>`**
 
 Configures how many strikes a user acquired when making spamming.
 
-### **`autodehoist <strikes>`**
+### **`..autodehoist <strikes>`**
 
 Do not let a user stay on top of the server using special characters.
 
-### **`ignoredchannels <add | remove> <channel>`**
+### **`..ignoredchannels <add | remove> <channel>`**
 
 Added channels will be ignored in the automod system.
 
-### **`ignoredroles <add | remove> <role>`**
+### **`..ignoredroles <add | remove> <role>`**
 
 Added roles will be ignored in the automod system.
 
-### **`ignoredusers <add | remove> <user>`**
+### **`..ignoredusers <add | remove> <user>`**
 
 Added users will be ignored in the automod system
 
-### **`maxlines <number | OFF>`**
+### **`..maxlines <number | OFF>`**
 
 Defines the maximum number of lines that a message can have. Any message that contains more than the maximum will be deleted and users will receive a strike for each additional line.
 
-### **`maxmentions <number | OFF>`**
+### **`..maxmentions <number | OFF>`**
 
 Defines the maximum number of mentions that a message can have. Any message that contains more than the maximum will be deleted and users will receive a strike for each additional line.
 
-### **`raidmode <ON | OFF>`**
+### **`..raidmode <ON | OFF>`**
 
 Enable/Disable anti-bad words filter.
 
 * ## 🗺 General
-### **`info`**
+### **`..info`**
 See informations regarding bot itself.
 
-### **`invite`**
+### **`..invite`**
 Sends the Manager's invite.
 
-### **`ping`**
+### **`..ping`**
 Shows the ping.
 
-### **`roleinfo <role>`**
-See informations regarding bot itself.
+### **`..roleinfo <role>`**
+Shows information about a role.
 
-### **`info`**
-See informations regarding bot itself.
+### **`..serverinfo`**
+Shows information about the guild in which the command is used.
 
-### **`info`**
-See informations regarding bot itself.
+### **`..userinfo [user]`**
+Shows information about a given user, and if it does not include anyone, shows information about who issued the command.
+
+
+* ## 👮‍♂️ Moderation
+
+### **`..ban <@user or userIDs...> [duration] [reason]`**
+
+Ban the given users (@users or userIDs). If a period of time is included, the user will be disbanded after the time provided. If a reason to include, that reason will be used without an audit log and a moderation log.
+
+### **`..check`**
+
+Check how many strike's a user has, as well as their mute or ban status, if any.
+
+### **`..clean <parameters>`**
+
+Delete messages when given the [parameters](https://github.com/Snuffz/ManagerBot/wiki/%F0%9F%9A%A8-Clean-Messages) provided.
+
+### **`..kick <@user or userIDs...> [reason]`**
+
+Kicks all of the provided users (@user or userIDs). If a reason is included, that reason is used in the audit log and moderation log.
+
+### **`..mute <@user or userIDs...> [duration] [reason]`**
+
+Mute all members provided (@user or userIDs), if it has a duration included, after it ends the mute is automatically removed.
+
+### **`..scan <warn | ban>`**
+
+Scans all members of the server and checks if any of them are on my blacklist.
+
+### **`..silentban <@user or userIDs...> [duration] [reason]`**
+
+Same as ban, but without deleting any messages.
+
+### **`..softban <@users or user IDs...> [reason]`**
+
+Ban and at the same time remove the user ban provided. This is useful for kicking the user from the server and clearing all his messages.
+
+### **`..strike [number] <@users> <reason>`**
+
+Gives the specified number of warnings (or 1, if not specified) to the users provided. Each user will receive a private message informing them of strikes and the reason for them.
+
+### **`..unban <@users or user IDs...> [reason]`**
+
+Unbans all of the provided users. If a reason is included, that reason is used in the audit log and moderation log.
+
+### **`..unmute <@users or userIDs...> [reason]`**
+
+Remove Muted role from all users provided (@user or userIDs).
+
+### **`..voicekick <@user or userIDs...>`**
+
+Kicks all users provided by the voice channel
+
+### **`..voicemove [channel]`**
+
+Move all members from one channel to another.
