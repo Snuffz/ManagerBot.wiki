@@ -2,6 +2,9 @@
 
 I (Snuff) the Manager in September 2020 using the library [Discord.js](https://discord.js.org/#/). He was supposed to be my private bot, for my bot servers etc, but just before I finished him, some friends of mine said it would be a good idea to leave him for everyone.
 
+## 🖼 Inspiration
+
+To create the Manager I was inspired by 2 other bots, [Vortex](https://discord.bots.gg/bots/240254129333731328) and the old ModCord, both are great moderation bots :).
 ## ❓ Common Questions
 
 > _Do you think about leaving the Manager in other languages?_
