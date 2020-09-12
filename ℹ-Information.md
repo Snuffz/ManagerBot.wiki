@@ -11,6 +11,10 @@ To create the Manager I was inspired by 2 other bots, [Vortex](https://discord.b
 
 Not at the moment, but maybe when I have some time I will.
 
+> _Why or minimum of members?_
+
+There is no reason to moderate a server with so few members.
+
 > _When will you release Manager codes?_
 
 I usually set a goal, for example, 500 servers. I must have mentioned this on my server.
