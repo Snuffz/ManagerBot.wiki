@@ -177,22 +177,22 @@ Defines the channel on which the voice channel inputs and outputs of the server 
 
 * ## 🛠 Tools
 
-### **`announce <channel> <role> <message>`**
+### **`..announce <channel> <role> <message>`**
 
 Announce something on some channel.
 
-### **`audit [number]`**
+### **`..audit [number]`**
 
 Shows the latest audit logs.
 
-### **`dehoist [symbol]`**
+### **`..dehoist [symbol]`**
 
 Changes the nickname of all users who have such a symbol provided.
 
-### **`lookup <ID | invite>`**
+### **`..lookup <ID | invite>`**
 
 Search for a user or guild using the ID or invite.
 
-### **`track <invite-code>`**
+### **`..track <invite-code>`**
 
 See information about an invite code.
