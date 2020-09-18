@@ -27,7 +27,7 @@ Configures how many strikes a user acquired when sending referral links.
 
 Configures how many strikes a user acquired when making spamming.
 
-### **`..autodehoist <strikes>`**
+### **`..autodehoist <character | OFF>`**
 
 Do not let a user stay on top of the server using special characters.
 
