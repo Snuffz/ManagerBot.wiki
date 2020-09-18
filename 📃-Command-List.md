@@ -181,10 +181,6 @@ Defines the channel on which the voice channel inputs and outputs of the server 
 
 Announce something on some channel.
 
-### **`announce <channel> <role> <message>`**
-
-Announce something on some channel.
-
 ### **`audit [number]`**
 
 Shows the latest audit logs.
