@@ -10,6 +10,10 @@
 
 ***
 
+### [🌪 TimeZone](https://github.com/Snuffz/ManagerBot/wiki/%F0%9F%8C%AA-TimeZone)
+
+***
+
 ### [🗣 Arguments Guide](https://github.com/Snuffz/ManagerBot/wiki/%F0%9F%97%A3-Arguments-Guide)
 
 ***
