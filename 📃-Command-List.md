@@ -189,7 +189,7 @@ Shows the latest audit logs.
 
 Changes the nickname of all users who have such a symbol provided.
 
-### **`lookup <userID | guildID or guild Invite>`**
+### **`lookup <ID | invite>`**
 
 Search for a user or guild using the ID or invite.
 
