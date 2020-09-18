@@ -4,7 +4,7 @@
 
 **@user or userID** - Delete all messages sent by a user
 
-**"text"** - Delete messages that contain such text 
+**"quote"** - Delete messages that contain such text 
 
 **/regex/** - Delete messages using regex
 
