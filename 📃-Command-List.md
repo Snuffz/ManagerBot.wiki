@@ -55,6 +55,9 @@ Defines the maximum number of mentions that a message can have. Any message that
 
 Enable/Disable anti-raid mode.
 
+### **`..resolvelinks <ON | OFF>`**
+Enable/Disable resolve links mode. When active, any links redirected to other malicious servers or websites are deleted.
+
 * ## 🗺 General
 ### **`..info`**
 See informations regarding bot itself.
