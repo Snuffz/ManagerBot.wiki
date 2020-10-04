@@ -51,6 +51,10 @@ Defines the maximum number of lines that a message can have. Any message that co
 
 Defines the maximum number of mentions that a message can have. Any message that contains more than the maximum will be deleted and users will receive a strike for each additional line.
 
+### **`..maxmentions roles <number | OFF>`**
+
+Defines the maximum number of roles mentions that a message can have.
+
 ### **`..raidmode <ON | OFF>`**
 
 Enable/Disable anti-raid mode.
