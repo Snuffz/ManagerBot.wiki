@@ -2,7 +2,7 @@
 
 **<number<number>>** - Delete a number from 2 to 1000 messages on the channel
 
-**@user or userID** - Delete all messages sent by a user
+**@user** or **userID** - Delete all messages sent by a user
 
 **"quote"** - Delete messages that contain such text 
 
