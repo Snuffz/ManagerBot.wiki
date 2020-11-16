@@ -16,6 +16,22 @@
 
 Note: Pinned messages will be ignored, obviously removing the pinned filter.
 
+## Examples
+
+#### You can fully filter a message. Here are some examples:
+
+```
+..clean @Snuff "join pls"
+```
+
+Clean a messages to Snuff that have "join pls".
+
+```
+..clean 250 bots pinned
+```
+
+Search up to 250 pinned messages sent by bots.
+
 ## Limitations
 
 - Messages older than 2 weeks cannot be deleted.
