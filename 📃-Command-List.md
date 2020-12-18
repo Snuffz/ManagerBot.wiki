@@ -51,6 +51,10 @@ Defines the maximum number of lines that a message can have. Any message that co
 
 Defines the maximum number of mentions that a message can have. Any message that contains more than the maximum will be deleted and users will receive a strike for each additional line.
 
+### **`..filter <add | remove> <category> <strikes> <words...>`**
+
+Filter the provided words separately and apply a number of strikes to the author.
+
 ### **`..maxmentions roles <number | OFF>`**
 
 Defines the maximum number of roles mentions that a message can have.
