@@ -24,4 +24,10 @@
 
 ### [🚩 Strikes](https://github.com/Snuffz/ManagerBot/wiki/%F0%9F%9A%A9-Strikes)
 
+### [🚷 Filter Words](https://github.com/Snuffz/ManagerBot/wiki/%F0%9F%9A%B7-Filter-Words)
+
+***
+
+### [🛡 Automod](https://github.com/Snuffz/ManagerBot/wiki/%F0%9F%9B%A1-Automod)
+
 
