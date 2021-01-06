@@ -64,7 +64,7 @@ Enable/Disable anti-raid mode.
 Enable/Disable resolve links mode. When active, any links redirected to other malicious servers or websites are deleted.
 
 * ## 🗺 General
-### **`..info`**
+### **`..about`**
 See informations regarding bot itself.
 
 ### **`..invite`**
@@ -89,7 +89,7 @@ Shows information about a given user, and if it does not include anyone, shows i
 
 Ban the given users (@users or userIDs). If a period of time is included, the user will be disbanded after the time provided. If a reason to include, that reason will be used without an audit log and a moderation log.
 
-### **`..check`**
+### **`..check <user>`**
 
 Check how many strike's a user has, as well as their mute or ban status, if any.
 
