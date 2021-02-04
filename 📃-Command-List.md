@@ -56,10 +56,6 @@ Filter the provided words separately and apply a number of strikes to the author
 
 Defines the maximum number of roles mentions that a message can have.
 
-### **`..raidmode <ON | OFF>`**
-
-Enable/Disable anti-raid mode.
-
 ### **`..resolvelinks <ON | OFF>`**
 Enable/Disable resolve links mode. When active, any links redirected to other malicious servers or websites are deleted.
 
@@ -105,9 +101,9 @@ Kicks all of the provided users (@user or userIDs). If a reason is included, tha
 
 Mute all members provided (@user or userIDs), if it has a duration included, after it ends the mute is automatically removed.
 
-### **`..scan <warn | ban>`**
+### **`..raidmode [ON | OFF] [reason]**
 
-Scans all members of the server and checks if any of them are on my blacklist.
+Enable/Disable anti-raid mode.
 
 ### **`..silentban <@user or userIDs...> [duration] [reason]`**
 
@@ -201,6 +197,6 @@ Changes the nickname of all users who have such a symbol provided.
 
 Search for a user or guild using the ID or invite.
 
-### **`..track <invite-code>`**
+### **`..inviteprune [max uses]`**
 
-See information about an invite code.
+Deletes invites with up to a certain number of uses.
