@@ -181,7 +181,7 @@ Defines the channel on which the voice channel inputs and outputs of the server 
 
 * ## 🛠 Tools
 
-### **`..announce <channel> <role> <message>`**
+### **`..announce <channel> <role name> / <message>`**
 
 Announce something on some channel.
 
