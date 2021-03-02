@@ -91,7 +91,7 @@ Check how many strike's a user has, as well as their mute or ban status, if any.
 
 ### **`..clean <parameters>`**
 
-Delete messages when given the [parameters](https://github.com/Snuffz/ManagerBot/wiki/%F0%9F%9A%A8-Clean-Messages) provided.
+Delete messages when given the [parameters](https://github.com/Snuffz/ManagerBot/wiki/Clean-Messages) provided.
 
 ### **`..kick <@user or userIDs...> [reason]`**
 
