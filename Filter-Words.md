@@ -25,7 +25,7 @@
 Filters messages that have those words included.
 
 ```
-.. filter add links 2 /[-a-zA-Z0-9@:%.+~#=]{1,256}.[a-zA-Z0-9()]{1,6}\b([-a-zA-Z0-9()@:%+.~#?&//=]*)?/
+.. filter add Links 2 /https*/
 ```
 
 Filter messages that match the regex.
