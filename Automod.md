@@ -10,7 +10,7 @@ One of the possible questions you may have is "why is it not working?", Perhaps 
 
 > _What commands to use this system?_
 
-There are several, see the [Command List](https://github.com/Snuffz/ManagerBot/wiki/%F0%9F%93%83-Command-List) for all information. 
+There are several, see the [Command List](https://github.com/Snuffz/ManagerBot/wiki/Command-List) for all information. 
 
 * # Filter Words
 
