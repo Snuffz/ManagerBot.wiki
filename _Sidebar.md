@@ -10,4 +10,4 @@
 
 ---
 
-[☎️ Snuff's Server](https://discord.gg/eEQBT4A)
+### [☎️ Snuff's Server](https://discord.gg/eEQBT4A)
