@@ -11,4 +11,4 @@
 ---
 
 ### [☎️ Snuff's Server](https://discord.gg/eEQBT4A)
-### [♾️](a)
+### [♾](a)
