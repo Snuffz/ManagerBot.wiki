@@ -1,0 +1,3 @@
+Users in the sidebar are sorted alphabetically and following the character code order (see the image below). For example, a user's name or nickname starting with ! will have them appear near or at the top of the member list. "Dehoisting" is modifying a user's nickname such that they will no longer appear at the top of the list. You can provide some symbols to the Manager: `!` `"` `#` `$` `%` & `\` `'` `(` `)` `*` `+` `,` `-` `.` `/`
+
+![SidebarImage](https://camo.githubusercontent.com/39c3457e0a6256d9e86867f2db76bf5acd4203eae1c0f6dd6ee027eedca396f2/68747470733a2f2f7777772e61736369697461626c652e636f6d2f696e6465782f617363696966756c6c2e676966)
