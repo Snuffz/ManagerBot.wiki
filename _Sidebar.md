@@ -6,7 +6,7 @@
 
 ### [🛡 Automod](https://github.com/Snuffz/ManagerBot/wiki/Automod)
 
-### [📃 Command List](https://github.com/Snuffz/ManagerBot/wiki/Command-List)
+### [📃 Command List](https://github.com/Snuffz/ManagerBot/wiki/Commands)
 
 ---
 
