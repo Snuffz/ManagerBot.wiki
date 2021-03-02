@@ -4,7 +4,7 @@ Strike is a form of warning to a member, as well as an easier way to punish.
 
 ## 🚩 Number of Strikes
 
-A member can have up to 100 strike's, or else use the punishments system to punish him (max 20).
+A member can have up to 100 strike's, or else use the punishments system to punish him (max 100).
 
 ## 🚩 Punishments System
 
