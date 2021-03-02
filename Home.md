@@ -1,35 +1,17 @@
-### [ℹ Information](https://github.com/Snuffz/ManagerBot/wiki/%E2%84%B9-Information)
+### [ℹ Information](https://github.com/Snuffz/ManagerBot/wiki/Information)
 
 ***
 
-### [📃 Command List](https://github.com/Snuffz/ManagerBot/wiki/%F0%9F%93%83-Command-List)
+### [🗣 Arguments Guide](https://github.com/Snuffz/ManagerBot/wiki/Arguments-Guide)
 
 ***
 
-### [☎ Support Server](https://github.com/Snuffz/ManagerBot/wiki/%E2%98%8E-Support-Server)
+### [🚩 Strikes](https://github.com/Snuffz/ManagerBot/wiki/Strikes)
 
 ***
 
-### [🌪 TimeZone](https://github.com/Snuffz/ManagerBot/wiki/%F0%9F%8C%AA-TimeZone)
+### [🛡 Automod](https://github.com/Snuffz/ManagerBot/wiki/Automod)
 
 ***
 
-### [🗣 Arguments Guide](https://github.com/Snuffz/ManagerBot/wiki/%F0%9F%97%A3-Arguments-Guide)
-
-***
-
-### [🚨 Clean Messages](https://github.com/Snuffz/ManagerBot/wiki/%F0%9F%9A%A8-Clean-Messages)
-
-***
-
-### [🚩 Strikes](https://github.com/Snuffz/ManagerBot/wiki/%F0%9F%9A%A9-Strikes)
-
-***
-
-### [🚷 Filter Words](https://github.com/Snuffz/ManagerBot/wiki/%F0%9F%9A%B7-Filter-Words)
-
-***
-
-### [🛡 Automod](https://github.com/Snuffz/ManagerBot/wiki/%F0%9F%9B%A1-Automod)
-
-
+### [📃 Command List](https://github.com/Snuffz/ManagerBot/wiki/Commands)
