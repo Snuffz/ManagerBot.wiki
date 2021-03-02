@@ -11,4 +11,4 @@
 ---
 
 ### [☎️ Snuff's Server](https://discord.gg/eEQBT4A)
-### [♾](a)
+### [♾️ Infinity Bot List](https://infinitybots.xyz/)
