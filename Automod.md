@@ -14,7 +14,7 @@ There are several, see the [Command List](https://github.com/Snuffz/ManagerBot/w
 
 * # Filter Words
 
-Filters messages using regex or quote, the messages that will be blocked must be provided using the command `..filter add <category> <strikes> <words...>`. To remove a filter just use `..filter remove <category>`. Read more at
+Filters messages using regex or quote, the messages that will be blocked must be provided using the command `..filter add <category> <strikes> <words...>`. To remove a filter just use `..filter remove <category>`. Read more at [Filter Words](https://github.com/Snuffz/ManagerBot/wiki/Filter-Words)
 
 * # Anti-copypasta 
 
