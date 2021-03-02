@@ -59,4 +59,4 @@ Raid protection for your server. It kicks all users who log in, preventing possi
 
 * # Ignored Users/Roles/Channels
 
-Ignores users, roles or channels in automod. Log channels cannot be set. Put the most trusted members and roles. Use `ignoredusers/roles/channels <add or remove> <#channel/@role/@user`, follow the command list.
+Ignores users, roles or channels in automod. Log channels cannot be set. Put the most trusted members and roles. Use `ignoredusers/roles/channels <add or remove> <#channel/@role/@user>`, follow the command list.
