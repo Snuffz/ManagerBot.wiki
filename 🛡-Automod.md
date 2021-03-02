@@ -12,11 +12,9 @@ One of the possible questions you may have is "why is it not working?", Perhaps 
 
 There are several, see the [Command List](https://github.com/Snuffz/ManagerBot/wiki/%F0%9F%93%83-Command-List) for all information. 
 
-* # Anti-Bad-Words 
+* # Filter Words
 
-The Manager deletes the message and applies strikes to those who send bad words. To apply such a system use `..antibad <strikes>`. `<strikes>` Represents the number of strikes that the user will receive, if in doubt follow the following example: `..antibad 1`
-
-The Anti-Bad-Words supports up to 3 languages (portuguese, english and spanish).
+Filters messages using regex or quote, the messages that will be blocked must be provided using the command `..filter add <category> <strikes> <words...>`. To remove a filter just use `..filter remove <category>`. Read more at
 
 * # Anti-copypasta 
 
