@@ -25,7 +25,7 @@
 Filters messages that have those words included.
 
 ```
-.. filter add Links 2 /https*/
+..filter add Links 2 /https*/
 ```
 
 Filter messages that match the regex.
