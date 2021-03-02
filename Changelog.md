@@ -12,5 +12,5 @@
 ### Wiki Changes
 
 * Pages and links have been tidied up.
-* [Filter Words](https://github.com/Snuffz/ManagerBot/wiki/Filter-Words) page created.
+* [Filter Words](https://github.com/Snuffz/ManagerBot/wiki/Filter-Words), [Dehoisting](https://github.com/Snuffz/ManagerBot/wiki/Dehoisting) and [Ignoring Channels, Roles and Users](https://github.com/Snuffz/ManagerBot/wiki/Ignoring-Channels,-Roles-and-Users) pages created.
 
