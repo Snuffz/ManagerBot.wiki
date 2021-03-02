@@ -19,7 +19,7 @@
 #### Here are some examples of how to use the command:
 
 ```
-..filter add bad 1 "fuck" "suck" "dick" "bitch"
+..filter add BadWords 1 "fuck" "suck" "dick" "bitch"
 ```
 
 Filters messages that have those words included.
