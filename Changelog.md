@@ -1,6 +1,22 @@
+## Version 1.2
+
+`Monday, 15 March 2021`
+
+### Command Changes
+
+* The `autoraidmode` command was added. The best anti-raid. 
+
+* The `raidmode` command has been improved for better use.
+
+* The `antinsfw` command has been fixed and is working perfectly.
+
+### Wiki Changes
+
+* A new page has been created with the name [Anti Raid](https://github.com/Snuffz/ManagerBot/wiki/Anti-Raid) to clear up any possible doubts of the anti-raid system
+
 ## Version 1.1
 
-`Tuesday, 02 Match 2021`
+`Tuesday, 02 March 2021`
 
 ### Command Changes 
 
