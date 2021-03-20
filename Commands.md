@@ -28,6 +28,10 @@ Configures how many strikes a user acquired when making spamming.
 
 Do not let a user stay on top of the server using special characters.
 
+### **`..autoraidmode <ON | OFF | joins/seconds>`**
+
+Configures Manager to automatically enable Anti-Raid Mode when it senses a raid. Setting `joins/seconds` will enable Anti-Raid Mode if there are at least `joins` new joins to the server within `seconds` seconds. Setting this to `ON` uses 10 joins in 10 seconds.
+
 ### **`..ignoredchannels <add | remove> <channel>`**
 
 Added channels will be ignored in the automod system.
