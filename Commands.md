@@ -185,9 +185,9 @@ Defines the channel on which the voice channel inputs and outputs of the server 
 
 Announce something on some channel.
 
-### **`..audit [number]`**
+### **`..audit <ALL | FROM | ACTION> [user or action]`**
 
-Shows the latest audit logs.
+Finds recent audit log entries (all entries, entries from a certain user, or entries of a specific action type) and displays them in a mobile-friendly format.
 
 ### **`..dehoist [symbol]`**
 
