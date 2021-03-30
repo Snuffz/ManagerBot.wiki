@@ -105,7 +105,7 @@ Kicks all of the provided users (@user or userIDs). If a reason is included, tha
 
 Mute all members provided (@user or userIDs), if it has a duration included, after it ends the mute is automatically removed.
 
-### **`..raidmode [ON | OFF] [reason]**
+### **`..raidmode [ON | OFF] [reason]`**
 
 Enable/Disable anti-raid mode.
 
